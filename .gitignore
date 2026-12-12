@@ -1,0 +1,14 @@
+# Virtual environment, rebuild with: python -m venv lmEnv && pip install torch transformers
+lmEnv/
+
+# Model weights are ~1 GB (GitHub rejects files over 100 MB)
+models/
+
+# Secrets
+.env
+
+__pycache__/
+.DS_Store
+
+# VS Code extension runtime files, not project code
+.github/modernize/
